@@ -69,6 +69,14 @@ sudo python3 app.py
 ```powershell
 python app.py
 ```
+
+#### 🤖 Installation on Android (Termux)
+
+```
+pip install wiretapper --break-system-packages
+```
+
+- 🤖 [Installation via (Android)](https://github.com/h9zdev/WireTapper/wiki/%F0%9F%A4%96-Installation-on-Android-(Termux))
  
 | 🖥️ Interface | 🔗 URL |
 |---|---|
